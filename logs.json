@@ -1,0 +1,10 @@
+[
+    {
+        "log_id": 1,
+        "timestamp": "2026-04-13 19:32:25",
+        "event": "LOGIN_SUCCESS",
+        "description": "Ashiga logged in",
+        "prev_hash": "0",
+        "curr_hash": "3b9273ade23c270f524a09e02958810fc7a48d406baa86bf09b563b670486ce5"
+    }
+]
